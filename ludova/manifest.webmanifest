@@ -1,0 +1,33 @@
+{
+ "name": "Ludova: 3D Ludo Board Game",
+ "short_name": "Ludova",
+ "description": "Classic Ludo in real 3D. Play the computer or pass and play with 2 to 6 friends. Free, no login, works offline.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#17696A",
+ "theme_color": "#17696A",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
